@@ -3,14 +3,14 @@ Enhancements:
 
 - Add toolbars to windows/treeviewer https://github.com/slizaa/slizaa/issues/58
 - Resolve aggregated dependencies action (toolbar) https://github.com/slizaa/slizaa/issues/59
-- [Mapper] Validate if a required concept has been applied before loading a mapped model https://github.com/slizaa/slizaa/issues/15
+- Validate if a required concept has been applied before loading a mapped model https://github.com/slizaa/slizaa/issues/15
 - "Load-Model-Wizard" should show tree instead of list.. https://github.com/slizaa/slizaa/issues/60
 - Packages must be ordered in flat packages model https://github.com/slizaa/slizaa/issues/53
-- [Dependency Table] Improve Dependency Table https://github.com/slizaa/slizaa/issues/39
-- [mapper] show exception details if mapping fails for some reason https://github.com/slizaa/slizaa/issues/51
-- [Selection] Reimplement 'org.slizaa.selection' using EMF https://github.com/slizaa/slizaa/issues/3
-- [Mapper] Clean-up / remove dangling nodes after mapping https://github.com/slizaa/slizaa/issues/44
-- [line-through]  [Releng] Automate the increase of versioning https://github.com/slizaa/slizaa/issues/43
+- Improve Dependency Table https://github.com/slizaa/slizaa/issues/39
+- show exception details if mapping fails for some reason https://github.com/slizaa/slizaa/issues/51
+- Reimplement 'org.slizaa.selection' using EMF https://github.com/slizaa/slizaa/issues/3
+- [ ] Clean-up / remove dangling nodes after mapping https://github.com/slizaa/slizaa/issues/44
+- [x] Automate the increase of versioning https://github.com/slizaa/slizaa/issues/43
 - Mark current selection in DSM and in graph view Mark current selection in DSM and in graph view https://github.com/slizaa/slizaa/issues/63
 
   
