@@ -1,7 +1,6 @@
 Enhancements:
 -------------
 
-
 - Add toolbars to windows/treeviewer https://github.com/slizaa/slizaa/issues/58
 - Resolve aggregated dependencies action (toolbar) https://github.com/slizaa/slizaa/issues/59
 - [Mapper] Validate if a required concept has been applied before loading a mapped model https://github.com/slizaa/slizaa/issues/15
@@ -27,7 +26,5 @@ New Features:
   - [Mapped Model Viewer] Add 'select siblings' action https://github.com/slizaa/slizaa/issues/5
 - Crop Dependencies https://github.com/slizaa/slizaa/issues/61
 - Add view for strongly connected components https://github.com/slizaa/slizaa/issues/57
-  - https://en.wikipedia.org/wiki/Strongly_connected_component
-  - https://en.wikipedia.org/wiki/Modular_decomposition
-- SCS-Radial Viewer https://github.com/slizaa/slizaa/issues/20 (Nils?) 
+- SCS-Radial Viewer https://github.com/slizaa/slizaa/issues/20
 - Provide a generic webbrowser window https://github.com/slizaa/slizaa/issues/55
