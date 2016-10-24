@@ -9,8 +9,8 @@ Enhancements:
 - Improve Dependency Table https://github.com/slizaa/slizaa/issues/39
 - show exception details if mapping fails for some reason https://github.com/slizaa/slizaa/issues/51
 - Reimplement 'org.slizaa.selection' using EMF https://github.com/slizaa/slizaa/issues/3
-- [ ] Clean-up / remove dangling nodes after mapping https://github.com/slizaa/slizaa/issues/44
-- [x] Automate the increase of versioning https://github.com/slizaa/slizaa/issues/43
+[ ] Clean-up / remove dangling nodes after mapping https://github.com/slizaa/slizaa/issues/44
+[x] Automate the increase of versioning https://github.com/slizaa/slizaa/issues/43
 - Mark current selection in DSM and in graph view Mark current selection in DSM and in graph view https://github.com/slizaa/slizaa/issues/63
 
   
