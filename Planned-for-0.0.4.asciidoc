@@ -12,6 +12,7 @@ Enhancements:
 - Mark current selection in DSM and in graph view Mark current selection in DSM and in graph view https://github.com/slizaa/slizaa/issues/63
 
 Done:
+
 - Automate the increase of versioning https://github.com/slizaa/slizaa/issues/43
   
 New Features:
