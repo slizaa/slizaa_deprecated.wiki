@@ -1,0 +1,33 @@
+Enhancements:
+-------------
+
+
+- Add toolbars to windows/treeviewer https://github.com/slizaa/slizaa/issues/58
+- Resolve aggregated dependencies action (toolbar) https://github.com/slizaa/slizaa/issues/59
+- [Mapper] Validate if a required concept has been applied before loading a mapped model https://github.com/slizaa/slizaa/issues/15
+- "Load-Model-Wizard" should show tree instead of list.. https://github.com/slizaa/slizaa/issues/60
+- Packages must be ordered in flat packages model https://github.com/slizaa/slizaa/issues/53
+- [Dependency Table] Improve Dependency Table https://github.com/slizaa/slizaa/issues/39
+- [mapper] show exception details if mapping fails for some reason https://github.com/slizaa/slizaa/issues/51
+- [Selection] Reimplement 'org.slizaa.selection' using EMF https://github.com/slizaa/slizaa/issues/3
+- [Mapper] Clean-up / remove dangling nodes after mapping https://github.com/slizaa/slizaa/issues/44
+- [Releng] Automate the increase of versioning https://github.com/slizaa/slizaa/issues/43
+- Mark current selection in DSM and in graph view Mark current selection in DSM and in graph view https://github.com/slizaa/slizaa/issues/63
+- show strongly connected components cycles in graph view https://github.com/slizaa/slizaa/issues/62
+  
+New Features:
+-------------
+- Add workspace support https://github.com/slizaa/slizaa/issues/50
+- [Mapping editor] Provide mapping perspective https://github.com/slizaa/slizaa/issues/17
+- [Releng] Add Oomph support https://github.com/slizaa/slizaa/issues/19
+- [Mapper] Support virtual nodes (e.g. to show 'missing types') https://github.com/slizaa/slizaa/issues/32
+- [Mapping] Provide a DSL for mapping a neo4j graph to a hierarchical graph https://github.com/slizaa/slizaa/issues/56 
+- Integrate cypher support https://github.com/slizaa/slizaa/issues/47
+- [Mapped Model Viewer] Selection type (selection/children of selection) should be configurable https://github.com/slizaa/slizaa/issues/13
+  - [Mapped Model Viewer] Add 'select siblings' action https://github.com/slizaa/slizaa/issues/5
+- Crop Dependencies https://github.com/slizaa/slizaa/issues/61
+- Add view for strongly connected components https://github.com/slizaa/slizaa/issues/57
+  - https://en.wikipedia.org/wiki/Strongly_connected_component
+  - https://en.wikipedia.org/wiki/Modular_decomposition
+- SCS-Radial Viewer https://github.com/slizaa/slizaa/issues/20 (Nils?) 
+- Provide a generic webbrowser window https://github.com/slizaa/slizaa/issues/55
