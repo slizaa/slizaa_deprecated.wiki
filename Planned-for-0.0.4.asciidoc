@@ -31,4 +31,5 @@ New Features:
 - Provide a generic webbrowser window https://github.com/slizaa/slizaa/issues/55
 
 Done:
+
 - Add workspace support https://github.com/slizaa/slizaa/issues/50
